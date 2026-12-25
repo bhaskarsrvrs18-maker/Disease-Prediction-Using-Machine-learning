@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>AJAX without jQuery</title>
+<style>
+body { font-family: Arial; }
+</style>
+</head>
+<body>
+
+<h2>AJAX without jQuery</h2>
+<button onclick="loadText()">Load Text</button>
+<p id="result"></p>
+
+<script>
+function loadText() {
+    var xhr = new XMLHttpRequest();
+
+    xhr.onload = function() {
+        if (xhr.status == 200)
+            document.getElementById("result").innerHTML = xhr.responseText;
+    };
+
+    xhr.open("GET", "sample.txt", true);
+    xhr.send();
+}
+</script>
+
+</body>
+</html>

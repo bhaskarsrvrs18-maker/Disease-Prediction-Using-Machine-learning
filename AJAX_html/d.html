@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>parseJSON Method</title>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+<h2>jQuery parseJSON()</h2>
+<button id="btn">Parse JSON</button>
+<div id="result"></div>
+
+<script>
+$("#btn").click(function() {
+    var str = '{"name":"Alice","age":30,"city":"New York"}';
+
+    var obj = JSON.parse(str);
+
+    $("#result").html(
+        "Name: " + obj.name + "<br>" +
+        "Age: " + obj.age + "<br>" +
+        "City: " + obj.city
+    );
+});
+</script>
+
+</body>
+</html>
+    

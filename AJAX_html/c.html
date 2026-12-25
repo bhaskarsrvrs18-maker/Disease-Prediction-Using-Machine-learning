@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>getJSON Method</title>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+<h2>jQuery getJSON()</h2>
+<button id="btn">Load JSON</button>
+<div id="result"></div>
+
+<script>
+$("#btn").click(function() {
+    $.getJSON("data.json", function(data) {
+        $("#result").html(
+            "Name: " + data.name + "<br>" +
+            "Age: " + data.age + "<br>" +
+            "Country: " + data.country
+        );
+    });
+});
+</script>
+
+</body>
+</html>

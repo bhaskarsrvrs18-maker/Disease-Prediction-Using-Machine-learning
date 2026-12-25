@@ -1,0 +1,28 @@
+
+<?php
+$file = "counter.txt";
+
+if (!file_exists($file))
+    file_put_contents($file, 0);
+
+$count = (int)file_get_contents($file);
+$count++;
+
+file_put_contents($file, $count);
+?>
+
+<html>
+<head>
+<title>Visitor Counter</title>
+<style>
+body { font-family: Arial; text-align: center; }
+h1 { color: blue; }
+</style>
+</head>
+<body>
+
+<h1>Welcome to Our Website!</h1>
+<h2>Total Visitors: <?php echo $count; ?></h2>
+
+</body>
+</html>

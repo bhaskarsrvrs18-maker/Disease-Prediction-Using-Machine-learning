@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>AJAX with jQuery</title>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+<h2>AJAX with jQuery</h2>
+<button id="btn">Load Text</button>
+<p id="result"></p>
+
+<script>
+$("#btn").click(function() {
+    $.ajax({
+        url: "sample.txt",
+        method: "GET",
+        success: function(data) {
+            $("#result").text(data);
+        }
+    });
+});
+</script>
+
+</body>
+</html>
